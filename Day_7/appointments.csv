@@ -1,0 +1,3 @@
+patient_name,branch,day,new_month,medicines_for_month,estimated_cost
+Tharun,kakinada,tomorrow,True,1,Rs 900-1100 (depends upon the health problem)
+vamsi,pithapuram,today,False,1,Rs 700-800 (depends upon the health problem)
