@@ -1,0 +1,52 @@
+2026-12-01 22:56:17,666 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-01 22:56:17,706 supervisor -> sales (Patient asking about diet rules and branch timings)
+2026-12-01 22:56:18,115 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-01 22:56:19,396 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-01 22:56:20,279 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-01 22:56:21,247 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-01 22:56:29,338 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-01 22:56:29,350 supervisor -> sales (Patient asking about diet rules and branch hours)
+2026-12-01 22:56:29,972 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-01 22:56:31,043 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-01 22:56:31,898 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-01 22:56:32,817 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-01 23:06:17,533 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-01 23:06:17,578 supervisor -> sales (Patient asks about diet rule and branch hours)
+2026-12-01 23:06:17,908 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-01 23:06:18,909 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-01 23:06:19,670 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-01 23:06:20,174 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-01 23:06:20,180 sales: appointment=None
+2026-12-01 23:06:20,183 supervisor -> FINISH (patient answered)
+2026-12-01 23:07:05,033 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-01 23:07:05,037 supervisor -> sales (Patient requests appointment booking)
+2026-12-01 23:07:05,546 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-01 23:07:06,327 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-01 23:07:07,049 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-01 23:07:07,055 sales: appointment={'patient_name': 'Tharun', 'branch': 'kakinada', 'day': 'Wednesday', 'new_month': True, 'medicines_for_month': 1, 'estimated_cost': 'Rs 900-1100 (depends upon the health problem)'}
+2026-12-01 23:07:07,696 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-01 23:07:07,703 supervisor -> operations (Appointment exists and not yet processed)
+2026-12-01 23:07:13,242 doctor_approval: approved=True
+2026-12-01 23:07:13,246 operations: saved appointment and generated slip for Tharun
+2026-12-01 23:07:13,249 supervisor -> FINISH (appointment handled)
+2026-12-01 23:07:21,756 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-01 23:07:21,759 supervisor -> sales (Patient wants to book an appointment)
+2026-12-01 23:07:22,136 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-01 23:07:22,954 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-01 23:07:23,571 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-01 23:07:24,599 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-01 23:07:24,605 sales: appointment={'patient_name': 'Vamsi', 'branch': 'pithapuram', 'day': 'Friday', 'new_month': True, 'medicines_for_month': 1, 'estimated_cost': 'Rs 900-1100 (depends upon the health problem)'}
+2026-12-01 23:07:25,308 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-01 23:07:25,314 supervisor -> operations (Appointment exists and needs processing)
+2026-12-01 23:07:26,914 doctor_approval: approved=False
+2026-12-01 23:07:26,917 decline: doctor declined slot
+2026-12-01 23:07:26,918 supervisor -> FINISH (appointment handled)
+2026-12-01 23:07:35,358 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-01 23:07:35,363 supervisor -> marketing (Doctor requests a health awareness post.)
+2026-12-01 23:07:36,176 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-01 23:07:36,181 marketing: draft post written
+2026-12-01 23:07:36,185 supervisor -> FINISH (post drafted)
+2026-12-03 11:00:29,775 INFO Sweet Crumbs Telegram bot is starting...
+2026-12-03 11:00:34,547 INFO Application started
+2026-12-03 11:00:42,128 INFO Application is stopping. This might take a moment.
+2026-12-03 11:00:42,130 INFO Application.stop() complete
